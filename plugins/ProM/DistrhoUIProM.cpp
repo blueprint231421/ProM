@@ -39,7 +39,7 @@ DistrhoUIProM::DistrhoUIProM()
 {
     const double scaleFactor = getScaleFactor();
 
-    setGeometryConstraints(256 * scaleFactor, 256 * scaleFactor, true);
+    setGeometryConstraints(256 * scaleFactor, 256 * scaleFactor, false);
 
     // no need to show resize handle if window is user-resizable
     // if (isResizable())
