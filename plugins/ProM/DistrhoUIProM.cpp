@@ -105,6 +105,7 @@ void DistrhoUIProM::onDisplay()
                 settings.titleFontURL = datadir + DISTRHO_OS_SEP_STR "fonts" DISTRHO_OS_SEP_STR "Vera.ttf";
                 settings.menuFontURL  = datadir + DISTRHO_OS_SEP_STR "fonts" DISTRHO_OS_SEP_STR "VeraMono.ttf";
                 settings.datadir      = datadir;
+                settings.aspectCorrection = true;
                 fPM = new projectM(settings);
             }
             else
