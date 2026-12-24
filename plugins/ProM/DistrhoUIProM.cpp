@@ -39,7 +39,7 @@ DistrhoUIProM::DistrhoUIProM()
 {
     const double scaleFactor = getScaleFactor();
 
-    setGeometryConstraints(256 * scaleFactor, 256 * scaleFactor, false);
+    setGeometryConstraints(256 * scaleFactor, 256 * scaleFactor, true);
 
     fResizeHandle.hide();
 }
