@@ -41,9 +41,7 @@ DistrhoUIProM::DistrhoUIProM()
 
     setGeometryConstraints(256 * scaleFactor, 256 * scaleFactor, false);
 
-    // no need to show resize handle if window is user-resizable
-    // if (isResizable())
-    //     fResizeHandle.hide();
+    fResizeHandle.hide();
 }
 
 DistrhoUIProM::~DistrhoUIProM()
